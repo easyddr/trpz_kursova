@@ -1,4 +1,6 @@
 package com.example;
+import com.example.ui.EditorWindow;
+
 import javax.swing.SwingUtilities;
 import javax.swing.JOptionPane;
 

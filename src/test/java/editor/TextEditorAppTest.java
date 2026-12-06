@@ -1,6 +1,6 @@
 package editor;
 
-import com.example.TextDocument;
+import com.example.model.TextDocument;
 import com.example.TextEditorApp;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

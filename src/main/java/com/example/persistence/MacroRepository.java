@@ -1,5 +1,10 @@
-package com.example;
+package com.example.persistence;
 
+import com.example.command.Command;
+import com.example.command.DeleteTextCommand;
+import com.example.command.InsertTextCommand;
+import com.example.command.MacroCommand;
+import com.example.model.TextDocument;
 import com.google.gson.Gson;
 import com.google.gson.reflect.TypeToken;
 

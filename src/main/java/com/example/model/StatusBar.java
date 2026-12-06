@@ -1,4 +1,4 @@
-package com.example;
+package com.example.model;
 
 public class StatusBar implements DocumentObserver {
 

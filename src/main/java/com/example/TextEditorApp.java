@@ -1,5 +1,19 @@
 package com.example;
 
+import com.example.command.CommandManager;
+import com.example.command.DeleteTextCommand;
+import com.example.command.InsertTextCommand;
+import com.example.command.MacroCommand;
+import com.example.encoding.EncodingService;
+import com.example.model.BookmarkManager;
+import com.example.model.StatusBar;
+import com.example.model.TextDocument;
+import com.example.persistence.MacroRepository;
+import com.example.persistence.MySQLConnection;
+import com.example.persistence.SnippetRepository;
+import com.example.syntax.JavaSyntaxParser;
+import com.example.syntax.SyntaxHighlightService;
+
 import java.io.FileNotFoundException;
 import java.io.IOException;
 import java.io.UnsupportedEncodingException;

@@ -1,8 +1,8 @@
 package editor;
 
-import com.example.JavaSyntaxParser;
-import com.example.SyntaxHighlightService;
-import com.example.TokenStyleFactory;
+import com.example.syntax.JavaSyntaxParser;
+import com.example.syntax.SyntaxHighlightService;
+import com.example.syntax.TokenStyleFactory;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;

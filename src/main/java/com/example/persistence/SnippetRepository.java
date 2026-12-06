@@ -1,4 +1,4 @@
-package com.example;
+package com.example.persistence;
 
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;

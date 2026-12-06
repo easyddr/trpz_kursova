@@ -1,6 +1,10 @@
 package editor;
 
-import com.example.*;
+import com.example.command.DeleteTextCommand;
+import com.example.command.InsertTextCommand;
+import com.example.command.MacroCommand;
+import com.example.model.TextDocument;
+import com.example.persistence.MacroRepository;
 import org.junit.jupiter.api.Test;
 
 import java.util.List;

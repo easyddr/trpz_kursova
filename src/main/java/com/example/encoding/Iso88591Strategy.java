@@ -1,4 +1,4 @@
-package com.example;
+package com.example.encoding;
 
 public class Iso88591Strategy implements EncodingStrategy {
     @Override

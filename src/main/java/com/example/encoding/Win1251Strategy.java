@@ -1,4 +1,4 @@
-package com.example;
+package com.example.encoding;
 
 public class Win1251Strategy implements EncodingStrategy {
 

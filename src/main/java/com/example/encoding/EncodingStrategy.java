@@ -1,4 +1,4 @@
-package com.example;
+package com.example.encoding;
 
 public interface EncodingStrategy {
     String name();

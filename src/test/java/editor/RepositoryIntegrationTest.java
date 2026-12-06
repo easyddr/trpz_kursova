@@ -1,6 +1,12 @@
 package editor;
 
 import com.example.*;
+import com.example.command.InsertTextCommand;
+import com.example.command.MacroCommand;
+import com.example.model.TextDocument;
+import com.example.persistence.MacroRepository;
+import com.example.persistence.MySQLConnection;
+import com.example.persistence.SnippetRepository;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 

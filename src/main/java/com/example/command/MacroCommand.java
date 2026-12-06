@@ -1,4 +1,4 @@
-package com.example;
+package com.example.command;
 
 import java.util.ArrayList;
 import java.util.Collections;

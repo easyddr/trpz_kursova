@@ -1,4 +1,4 @@
-package com.example;
+package com.example.model;
 
 import java.util.Collections;
 import java.util.Map;

@@ -1,7 +1,7 @@
 package editor;
 
-import com.example.BookmarkManager;
-import com.example.TextDocument;
+import com.example.model.BookmarkManager;
+import com.example.model.TextDocument;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 

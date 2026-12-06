@@ -1,4 +1,4 @@
-package com.example;
+package com.example.encoding;
 
 import java.nio.ByteBuffer;
 import java.nio.charset.CharacterCodingException;

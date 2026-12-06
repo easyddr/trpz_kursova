@@ -1,6 +1,6 @@
 package editor;
 
-import com.example.TextDocument;
+import com.example.model.TextDocument;
 import org.junit.jupiter.api.Test;
 
 import java.util.concurrent.atomic.AtomicInteger;

@@ -1,4 +1,7 @@
-package com.example;
+package com.example.ui;
+
+import com.example.persistence.MySQLConnection;
+import com.example.TextEditorApp;
 
 import javax.swing.*;
 import javax.swing.event.DocumentEvent;
@@ -11,7 +14,6 @@ import javax.swing.text.StyleConstants;
 import javax.swing.text.StyledDocument;
 import java.awt.*;
 import java.awt.event.KeyEvent;
-import java.io.File;
 import java.io.IOException;
 import java.nio.file.Path;
 import java.sql.SQLException;

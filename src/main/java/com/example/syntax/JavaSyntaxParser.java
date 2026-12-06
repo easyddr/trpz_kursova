@@ -1,7 +1,7 @@
-package com.example;
+package com.example.syntax;
 
 
-import com.example.TokenStyleFactory.TokenType;
+import com.example.syntax.TokenStyleFactory.TokenType;
 
 import java.util.ArrayList;
 import java.util.List;

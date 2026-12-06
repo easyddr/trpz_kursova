@@ -1,4 +1,4 @@
-package com.example;
+package com.example.encoding;
 
 import java.io.UnsupportedEncodingException;
 import java.util.List;
