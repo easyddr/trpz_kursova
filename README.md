@@ -129,13 +129,15 @@ mvn compile exec:java -Dexec.mainClass="com.example.Main"
 mvn clean package
 java -jar target/text-editor-1.0.0.jar
 ```
+### Збірка програми для Windows (з вбудованою Java)
 
-Інсталятор для Windows з вбудованою Java (потрібні JDK 25 і WiX Toolset; збирати на Windows):
-
+**1. Повноцінний інсталятор `.exe` (потрібні JDK 25 та WiX Toolset):**
 ```
-jpackage --type exe --input target --name TextEditor ^
-  --main-jar text-editor-1.0.0.jar --main-class com.example.Main ^
-  --app-version 1.0.0 --win-menu --win-shortcut --win-dir-chooser
+jpackage --type exe --input target --name TextEditor --main-jar text-editor-1.0.0.jar --main-class com.example.Main --app-version 1.0.0 --win-menu --win-shortcut --win-dir-chooser
 ```
 
-Щоб отримати папку з `TextEditor.exe` без WiX, замініть `--type exe` на `--type app-image`.
+**2. Портативна версія без встановлення (потрібен лише JDK 25, без WiX):**
+```
+jpackage --type app-image --input target --name TextEditor --main-jar text-editor-1.0.0.jar --main-class com.example.Main --app-version 1.0.0
+```
+У результаті буде створено папку `TextEditor` із готовим файлом `TextEditor.exe`.
