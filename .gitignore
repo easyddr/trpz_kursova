@@ -1,9 +1,9 @@
 target/
-TextEditor/
 !.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
 .kotlin
+TextEditor/
 
 ### IntelliJ IDEA ###
 .idea/modules.xml
