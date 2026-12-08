@@ -42,7 +42,7 @@ public class EditorWindow extends JFrame {
         String url = System.getenv().getOrDefault(
                 "DB_URL", MySQLConnection.DEFAULT_URL);
         String user = System.getenv().getOrDefault("DB_USER", "root");
-        String password = System.getenv().getOrDefault("DB_PASSWORD", "");
+        String password = System.getenv().getOrDefault("DB_PASSWORD", "admin");
 
         app = new TextEditorApp(url, user, password);
         app.newDocument("Untitled.txt");
