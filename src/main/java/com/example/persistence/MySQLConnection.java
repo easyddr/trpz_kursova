@@ -12,7 +12,8 @@ import java.util.Objects;
 public class MySQLConnection implements AutoCloseable {
 
     public static final String DEFAULT_URL = "jdbc:mysql://localhost:3306/text_editor"
-            + "?createDatabaseIfNotExist=true&useUnicode=true&characterEncoding=UTF-8&serverTimezone=UTC";
+            + "?createDatabaseIfNotExist=true&useUnicode=true&characterEncoding=UTF-8"
+            + "&connectionCollation=utf8mb4_unicode_ci&serverTimezone=UTC";
 
     private final String url;
     private final String user;
@@ -36,9 +37,17 @@ public class MySQLConnection implements AutoCloseable {
     public synchronized Connection getConnection() throws SQLException {
         if (connection == null || connection.isClosed()) {
             connection = DriverManager.getConnection(url, user, password);
+            useUtf8(connection);
             schemaReady = false;
         }
         return connection;
+    }
+
+    private static void useUtf8(Connection conn) {
+        try (Statement statement = conn.createStatement()) {
+            statement.execute("SET NAMES utf8mb4 COLLATE utf8mb4_unicode_ci");
+        } catch (SQLException ignored) {
+        }
     }
 
     public synchronized void initSchema() throws SQLException {
